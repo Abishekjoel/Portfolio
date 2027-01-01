@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abishek Joel | AI / ML Engineer &amp; Full Stack Developer</title>
+    <meta name="description" content="Abishek Joel is an AI / ML Engineer and Full Stack Developer building digital experiences that feel alive.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'%3E%3Crect width='34' height='34' rx='8' fill='%230a2114'/%3E%3Cg fill='none' stroke='%23a8dfa4' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 26 17 8l11 18M12 26l5-8 5 8'/%3E%3C/g%3E%3C/svg%3E">
+    <meta name="theme-color" content="#04100a">
+    <link rel="preload" as="image" href="assets/posters/hero-phone.webp" media="(max-width: 768px) and (orientation: portrait)" fetchpriority="high">
+    <link rel="preload" as="image" href="assets/posters/hero.webp" media="(min-width: 769px), (orientation: landscape)" fetchpriority="high">
+    <link rel="preload" as="font" type="font/woff2" href="assets/fonts/montserrat.woff2" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="assets/fonts/playfair-italic.woff2" crossorigin>
+    <link rel="stylesheet" href="style.css?v=34">
+    <script>
+        /* hide hero content until scroll-fx.js sets up its entrance (failsafe: 4s) */
+        if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            document.documentElement.classList.add('fx-pending');
+            setTimeout(function () { document.documentElement.classList.remove('fx-pending'); }, 4000);
+        }
+    </script>
+    <noscript><style>video[data-video]{ background-image: var(--poster) !important; } .skill-card, #Contact .reveal{ opacity: 1 !important; transform: none !important; }</style></noscript>
+</head>
+<body>
+    <a href="#About" class="skip-link">Skip to content</a>
+    <nav class="nav" aria-label="Main">
+        <a href="#Hero" class="logo" aria-label="Home">
+            <svg width="34" height="34" viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 28 L17 5 L31 28"/>
+                <path d="M11 28 L17 18 L23 28"/>
+            </svg>
+        </a>
+        <ul class="nav-links">
+            <li><a href="#Hero" class="active">Home</a></li>
+            <li><a href="#About">About</a></li>
+            <li><a href="#Skills">Skills</a></li>
+            <li><a href="#Projects">Projects</a></li>
+            <li><a href="#Contact">Contact</a></li>
+            <li class="nav-indicator" aria-hidden="true"></li>
+        </ul>
+        <div class="nav-actions">
+            <button type="button" class="motion-toggle" data-motion-toggle aria-pressed="false" aria-label="Pause background motion" title="Pause background motion">
+                <svg class="mt-pause" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 3.5v9M10.5 3.5v9"/></svg>
+                <svg class="mt-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6L12.6 8z"/></svg>
+            </button>
+            <a href="#Contact" class="btn btn-outline nav-cta">Let's Talk <span class="arrow">&#8599;</span></a>
+            <button type="button" class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="siteMenu"><i></i><i></i></button>
+        </div>
+    </nav>
+
+    <!-- Fullscreen menu (small screens) -->
+    <div class="menu" id="siteMenu" inert>
+        <ul class="menu-list">
+            <li><a href="#Hero">Home</a></li>
+            <li><a href="#About">About</a></li>
+            <li><a href="#Skills">Skills</a></li>
+            <li><a href="#Projects">Projects</a></li>
+            <li><a href="#Contact">Contact</a></li>
+        </ul>
+        <div class="menu-foot">
+            <a href="mailto:joeljoel3813@gmail.com">joeljoel3813@gmail.com</a>
+            <button type="button" class="motion-toggle has-label" data-motion-toggle aria-pressed="false" aria-label="Pause background motion">
+                <svg class="mt-pause" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 3.5v9M10.5 3.5v9"/></svg>
+                <svg class="mt-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6L12.6 8z"/></svg>
+                <span>Background motion</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Curtain for long jumps between sections (scroll-fx.js) -->
+    <div class="curtain" id="curtain" aria-hidden="true"><span class="curtain-label"></span></div>
+
+    
+    <section id="Hero">
+        <video class="hero-video fx-parallax" data-video="hero" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+        <div class="hero-overlay"></div>
+
+
+        <div class="hero-content">
+            <p class="eyebrow"><span class="dot"></span>Creative Developer</p>
+            <h1>Building digital <em>experiences</em> that feel alive.</h1>
+            <p class="hero-text">I design and develop thoughtful digital experiences combining technology, interaction and visual storytelling.</p>
+            <div class="hero-buttons">
+                <a href="#Projects" class="btn btn-light">View My Work <span class="arrow">&#8599;</span></a>
+                <a href="#About" class="btn btn-outline">About Me</a>
+            </div>
+        </div>
+
+        <figure class="polaroid"><div class="polaroid-card">
+            <div class="polaroid-photo"><img fetchpriority="high" src="assets/profilepic.webp" alt="Abishek Joel" width="800" height="800"></div>
+            <figcaption>
+                <div>
+                    <span class="name">Abishek Joel</span>
+                    <span class="role">AI / ML Engineer</span>
+                </div>
+                <span class="status"><i></i>Available</span>
+            </figcaption>
+        </div></figure>
+
+        <a href="#About" class="scroll-hint"><span>Scroll to explore</span> <span class="scroll-arrow">&#8595;</span></a>
+    </section>
+
+
+
+    <section id="About">
+        <video class="about-video fx-parallax" data-video="about" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+        <div class="about-overlay"></div>
+        <div class="about-container">
+            <div class="about-content">
+                <div class="about-eyebrow">
+                    <span>About Me</span>
+                </div>
+
+                <h2 class="about-title">
+                    <span class="title-greeting">Hi, I'm</span>
+                    <span class="title-name">Abishek Joel</span>
+                    <span class="title-role">AI / ML Engineer</span>
+                </h2>
+
+                <p class="about-bio">
+                    I'm a BE graduate and currently pursuing my MBA, with a strong interest in Artificial Intelligence and Machine Learning. I'm currently working at <span class="highlight">FoxTech Private Solutions</span> as an AI ML Engineer, where I build intelligent solutions and learn something new every day.
+                </p>
+
+                <a href="#Contact" class="btn btn-outline about-cta">Let's Connect <span class="arrow">&#8599;</span></a>
+            </div>
+
+            <div class="about-cards">
+                <div class="about-card">
+                    <div class="card-icon">
+                        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                            <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                        </svg>
+                    </div>
+                    <div class="card-info">
+                        <h3>B.E. Graduate</h3>
+                        <p>Computer Science</p>
+                    </div>
+                </div>
+
+                <div class="about-card">
+                    <div class="card-icon">
+                        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+                            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+                        </svg>
+                    </div>
+                    <div class="card-info">
+                        <h3>MBA</h3>
+                        <p>Currently Pursuing</p>
+                    </div>
+                </div>
+
+                <div class="about-card">
+                    <div class="card-icon">
+                        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="7" width="20" height="14" rx="3"/>
+                            <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/>
+                            <path d="M12 12v2"/>
+                        </svg>
+                    </div>
+                    <div class="card-info">
+                        <h3>AI ML Engineer</h3>
+                        <p>FoxTech Private Solutions</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Hanging developer ID badge (physics in about-badge.js) -->
+        <div class="idb-stage" id="idbStage" aria-hidden="true">
+            <svg class="idb-rope" id="idbRope">
+                <path class="idb-rope-base" id="idbRopeBase"/>
+                <path class="idb-rope-face" id="idbRopePath"/>
+                <path class="idb-rope-shine" id="idbRopeShine"/>
+                <text class="idb-rope-print"><textPath href="#idbRopePath" startOffset="8%">ABISHEK JOEL &#183; DEVELOPER &#183; ABISHEK JOEL &#183; DEVELOPER &#183; ABISHEK JOEL</textPath></text>
+            </svg>
+            <div class="idb-card-wrap" id="idbCard">
+                <div class="idb-clip">
+                    <span class="idb-crimp"></span>
+                    <span class="idb-swivel"></span>
+                    <span class="idb-ring"></span>
+                    <span class="idb-hook"></span>
+                </div>
+                <div class="idb-pivot" id="idbPivot">
+                    <div class="idb-holder">
+                        <span class="idb-slot"></span>
+                        <div class="idb-card">
+                            <div class="idb-card-top">
+                                <svg class="idb-logo" viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 28 L17 5 L31 28"/><path d="M11 28 L17 18 L23 28"/></svg>
+                                <span class="idb-label">Developer ID</span>
+                                <span class="idb-year">2026</span>
+                            </div>
+                            <div class="idb-avatar"><img src="assets/profilepic.webp" alt="Abishek Joel" draggable="false"></div>
+                            <div class="idb-name">Abishek Joel</div>
+                            <div class="idb-role">AI / ML Engineer</div>
+                            <div class="idb-details">
+                                <div><span>ID No.</span><b>DEV-AJ-1510</b></div>
+                                <div><span>Issued</span><b>Portfolio 2026</b></div>
+                            </div>
+                            <div class="idb-barcode"></div>
+                        </div>
+                        <span class="idb-gloss"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="Skills">
+        <video class="skills-video fx-parallax" data-video="skills" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+        <div class="skills-overlay"></div>
+
+        <div class="skills-inner">
+            <div class="skills-intro">
+                <span class="skills-eyebrow">My Skills</span>
+                <h2 class="skills-heading">Skills &amp; <em>Technologies</em></h2>
+                <p class="skills-sub">Tools and technologies I use to bring ideas to life</p>
+                <dl class="stats" id="siteStats" hidden></dl>
+                <a href="#Projects" class="btn btn-outline skills-cta">Explore My Stack <span class="arrow">&#8599;</span></a>
+            </div>
+
+            <div class="skills-cards">
+                <article class="skill-card" style="--i:0" data-skill="fullstack" role="button" tabindex="0">
+                    <div class="skill-card-icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20M10 8l-2 2 2 2M14 8l2 2-2 2"/></svg></div>
+                    <div class="skill-cover">
+                        <img class="skill-cover-art" src="assets/posters/projects-small.webp" alt="" width="640" height="360" decoding="async" loading="lazy">
+                        <div>
+                            <h3>Full Stack</h3>
+                            <p>End-to-end web apps with modern frameworks</p>
+                        </div>
+                        <div class="skill-card-logos">
+                            <img loading="lazy" decoding="async" src="assets/icons/react-original.svg" alt="React" title="React" onerror="this.style.display='none'">
+                            <img loading="lazy" decoding="async" src="assets/icons/nextjs-original.svg" alt="Next.js" title="Next.js" class="inv" onerror="this.style.display='none'">
+                            <img loading="lazy" decoding="async" src="assets/icons/nodejs-original.svg" alt="Node.js" title="Node.js" onerror="this.style.display='none'">
+                            <img loading="lazy" decoding="async" src="assets/icons/django-plain.svg" alt="Django" title="Django" class="mono" onerror="this.style.display='none'">
+                            <img loading="lazy" decoding="async" src="assets/icons/tailwindcss-original.svg" alt="Tailwind CSS" title="Tailwind CSS" onerror="this.style.display='none'">
+                            <img loading="lazy" decoding="async" src="assets/icons/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" onerror="this.style.display='none'">
+                        </div>
+                        <span class="skill-card-more">View details <span>&#8594;</span></span>
+                    </div>
+                </article>
+                <article class="skill-card" style="--i:1" data-skill="ai-ml" role="button" tabindex="0">
+                    <div class="skill-card-icon"><svg viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="3"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg></div>
+                    <div class="skill-cover">
+                        <img class="skill-cover-art" src="assets/posters/about-small.webp" alt="" width="640" height="360" decoding="async" loading="lazy">
+                        <div>
+                            <h3>AI &amp; ML</h3>
+                            <p>Turning data into intelligent solutions</p>
+                        </div>
+                        <div class="skill-card-logos">
+                            <img loading="lazy" decoding="async" src="assets/icons/python-original.svg" alt="Python" title="Python" onerror="this.style.display='none'">
+                            <img loading="lazy" decoding="async" src="assets/icons/pytorch-original.svg" alt="PyTorch" title="PyTorch" onerror="this.style.display='none'">
+                            <img loading="lazy" decoding="async" src="assets/icons/tensorflow-original.svg" alt="TensorFlow" title="TensorFlow" onerror="this.style.display='none'">
+                            <img loading="lazy" decoding="async" src="assets/icons/opencv-original.svg" alt="OpenCV" title="OpenCV" onerror="this.style.display='none'">
+                            <img loading="lazy" decoding="async" src="assets/icons/scikitlearn-original.svg" alt="Scikit-Learn" title="Scikit-Learn" onerror="this.style.display='none'">
+                            <img loading="lazy" decoding="async" src="assets/icons/numpy-original.svg" alt="NumPy" title="NumPy" onerror="this.style.display='none'">
+                        </div>
+                        <span class="skill-card-more">View details <span>&#8594;</span></span>
+                    </div>
+                </article>
+                <article class="skill-card" style="--i:2" data-skill="project-mgmt" role="button" tabindex="0">
+                    <div class="skill-card-icon"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="17" rx="2"/><path d="M9 2h6v4H9zM8 11l2 2 4-4M8 17h8"/></svg></div>
+                    <div class="skill-cover">
+                        <img class="skill-cover-art" src="assets/posters/hero-small.webp" alt="" width="640" height="360" decoding="async" loading="lazy">
+                        <div>
+                            <h3>Project Management</h3>
+                            <p>Planning, organizing and delivering on time</p>
+                        </div>
+                        <div class="skill-card-logos">
+                            <img loading="lazy" decoding="async" src="assets/icons/jira-original.svg" alt="Jira" title="Jira" onerror="this.style.display='none'">
+                            <img loading="lazy" decoding="async" src="assets/icons/confluence-original.svg" alt="Confluence" title="Confluence" onerror="this.style.display='none'">
+                            <img loading="lazy" decoding="async" src="assets/icons/github-original.svg" alt="GitHub" title="GitHub" class="inv" onerror="this.style.display='none'">
+                            <img loading="lazy" decoding="async" src="assets/icons/trello-plain.svg" alt="Trello" title="Trello" onerror="this.style.display='none'">
+                            <img loading="lazy" decoding="async" src="assets/icons/notion-original.svg" alt="Notion" title="Notion" class="inv" onerror="this.style.display='none'">
+                            <img loading="lazy" decoding="async" src="assets/icons/slack-original.svg" alt="Slack" title="Slack" onerror="this.style.display='none'">
+                        </div>
+                        <span class="skill-card-more">View details <span>&#8594;</span></span>
+                    </div>
+                </article>
+                <article class="skill-card" style="--i:3" data-skill="ui-ux" role="button" tabindex="0">
+                    <div class="skill-card-icon"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c1.2 0 1.8-.8 1.8-1.7 0-.5-.2-.9-.5-1.2-.3-.3-.5-.7-.5-1.2 0-.9.8-1.7 1.7-1.7H17a4 4 0 0 0 4-4C21 6.6 17 3 12 3z"/><circle cx="7.5" cy="11" r="1.2"/><circle cx="10" cy="7" r="1.2"/><circle cx="15" cy="7" r="1.2"/></svg></div>
+                    <div class="skill-cover">
+                        <img class="skill-cover-art" src="assets/posters/contact-small.webp" alt="" width="640" height="360" decoding="async" loading="lazy">
+                        <div>
+                            <h3>Design</h3>
+                            <p>Intuitive and beautiful user experiences</p>
+                        </div>
+                        <div class="skill-card-logos">
+                            <img loading="lazy" decoding="async" src="assets/icons/figma-original.svg" alt="Figma" title="Figma" onerror="this.style.display='none'">
+                            <img loading="lazy" decoding="async" src="assets/icons/xd-original.svg" alt="Adobe XD" title="Adobe XD" onerror="this.style.display='none'">
+                            <img loading="lazy" decoding="async" src="assets/icons/css3-original.svg" alt="CSS3" title="CSS3" onerror="this.style.display='none'">
+                            <img loading="lazy" decoding="async" src="assets/icons/sass-original.svg" alt="SCSS" title="SCSS" onerror="this.style.display='none'">
+                            <img loading="lazy" decoding="async" src="assets/icons/storybook-original.svg" alt="Storybook" title="Storybook" onerror="this.style.display='none'">
+                            <img loading="lazy" decoding="async" src="assets/icons/threejs-original.svg" alt="Three.js" title="Three.js" class="inv" onerror="this.style.display='none'">
+                        </div>
+                        <span class="skill-card-more">View details <span>&#8594;</span></span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scroll-driven type band: repeats the four skill titles, decorative -->
+    <div class="band" aria-hidden="true"><div class="band-track" id="bandTrack"></div></div>
+
+    <section id="Projects">
+        <video class="proj-video fx-parallax" data-video="projects" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+        <div class="proj-overlay"></div>
+
+        <div class="proj-wrap">
+            <div class="proj-intro">
+                <span class="proj-eyebrow">My Work</span>
+                <h2 class="proj-heading">Featured <em>Projects</em></h2>
+                <p class="proj-lead">A collection of projects that showcase my skills and passion for development.</p>
+                <div class="proj-more">
+                    <a href="#" class="proj-explore" data-open-projects>Explore All Projects <span class="proj-explore-circle">&#8594;</span></a>
+                </div>
+            </div>
+
+            <!-- cups and pictures are rendered from projects-data.js by projects-ui.js -->
+            <div class="ticket-slot">
+                <div class="ticket" id="projTicket" aria-live="polite">
+                    <div class="ticket-top"><span id="ticketNo"></span><span id="ticketType"></span></div>
+                    <h3 class="ticket-title" id="ticketTitle"></h3>
+                    <div class="ticket-pics" id="ticketPics"></div>
+                    <p class="proj-short" id="projShort"></p>
+                    <button type="button" class="proj-view" id="projView">View project <span>&#8594;</span></button>
+                </div>
+            </div>
+            <ul class="cups" id="projCups"></ul>
+            <svg width="0" height="0" style="position:absolute" aria-hidden="true"><linearGradient id="cupLight"><stop offset=".08" stop-color="#ffdca8" stop-opacity=".3"/><stop offset=".34" stop-color="#ffdca8" stop-opacity=".06"/><stop offset=".6" stop-color="#120802" stop-opacity=".08"/><stop offset=".92" stop-color="#120802" stop-opacity=".55"/></linearGradient></svg>
+        </div>
+    </section>
+
+    <section id="Contact">
+        <video class="contact-video fx-parallax" data-video="contact" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+        <div class="contact-overlay"></div>
+
+        <div class="contact-inner">
+            <!-- Left -->
+            <div class="contact-left">
+                <span class="contact-eyebrow">Get In Touch</span>
+                <h2 class="contact-heading reveal">
+                    <span class="contact-heading-top">Let&rsquo;s
+                        <svg class="contact-leaf" viewBox="0 0 40 48" aria-hidden="true"><defs><linearGradient id="leafG" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#2f9e4f"/><stop offset="1" stop-color="#9be58f"/></linearGradient></defs><path d="M6 46C6 26 14 8 36 2c2 20-8 36-28 40" fill="url(#leafG)"/><path d="M6 46C12 32 20 20 32 8" stroke="#1d6b34" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>
+                    </span>
+                    <em>Connect</em>
+                </h2>
+                <i class="contact-rule reveal"></i>
+                <p class="contact-lead reveal">Have a project in mind, a question, or just want to say hi?<br>I&rsquo;d love to hear from you!</p>
+                <i class="contact-rule reveal"></i>
+
+                <div class="contact-chips reveal">
+                    <a href="mailto:joeljoel3813@gmail.com" class="contact-chip"><i class="fa-regular fa-envelope"></i> joeljoel3813@gmail.com</a>
+                    <span class="contact-chip"><i class="fa-solid fa-location-dot"></i> Nagercoil, India</span>
+                </div>
+
+                <div class="contact-socials reveal">
+                    <a href="https://github.com/Abishekjoel" aria-label="GitHub" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/abishek-joel-g-m-b81549371/" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://www.instagram.com/abishek_joey_02/" aria-label="Instagram" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <!-- Right: form card -->
+            <form class="contact-card reveal" id="contactForm" data-email="joeljoel3813@gmail.com" novalidate>
+                <div class="contact-card-head">
+                    <svg class="contact-card-leaf" viewBox="0 0 60 64" aria-hidden="true"><defs><linearGradient id="leafG2" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#3fae5c"/><stop offset="1" stop-color="#b7f0a8"/></linearGradient></defs><path d="M10 62C8 40 18 18 44 6c4 24-8 44-34 50" fill="url(#leafG2)"/><path d="M10 62C14 44 24 28 40 12" stroke="#1d6b34" stroke-width="1.8" fill="none" stroke-linecap="round"/><path d="M12 60C2 52 0 40 6 28c10 8 12 20 6 32" fill="url(#leafG2)" opacity=".85"/></svg>
+                    <h3>Send a Message</h3>
+                </div>
+                <p class="contact-card-sub">Drop me a message and I&rsquo;ll get back to you soon.</p>
+                <i class="contact-rule"></i>
+
+                <label class="contact-field">
+                    <i class="fa-regular fa-user"></i>
+                    <input type="text" name="name" maxlength="100" placeholder="Your Name" aria-label="Your name" required autocomplete="name">
+                </label>
+                <label class="contact-field">
+                    <i class="fa-regular fa-envelope"></i>
+                    <input type="email" name="email" maxlength="200" placeholder="Your Email" aria-label="Your email" required autocomplete="email">
+                </label>
+                <label class="contact-field contact-field-area">
+                    <i class="fa-regular fa-message"></i>
+                    <textarea name="message" maxlength="5000" placeholder="Your Message..." aria-label="Your message" rows="4" required></textarea>
+                </label>
+
+                <!-- hidden from people; bots that fill it in are ignored -->
+                <input type="text" name="website" class="contact-trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+                <button type="submit" class="contact-send">
+                    <i class="fa-regular fa-paper-plane"></i> Send Message <span>&#8594;</span>
+                </button>
+                <p class="contact-status" id="contactStatus" role="status" aria-live="polite"></p>
+            </form>
+        </div>
+    </section>
+
+    <footer class="foot" id="Footer">
+        <div class="foot-top">
+            <p class="foot-line">Building digital <em>experiences</em> that feel alive.</p>
+            <a href="#Contact" class="btn btn-light">Let's Talk <span class="arrow">&#8599;</span></a>
+        </div>
+        <div class="foot-mark" aria-hidden="true"><span>Abishek</span> <em>Joel</em></div>
+        <div class="foot-row">
+            <span>&copy; 2026 Abishek Joel</span>
+            <span>Nagercoil, India</span>
+            <a href="mailto:joeljoel3813@gmail.com">joeljoel3813@gmail.com</a>
+            <a href="https://github.com/Abishekjoel" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/in/abishek-joel-g-m-b81549371/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://www.instagram.com/abishek_joey_02/" target="_blank" rel="noopener">Instagram</a>
+            <a href="#Hero" class="foot-up">Back to top <span>&#8593;</span></a>
+        </div>
+    </footer>
+
+        <!-- Skill notebook: illustrated cover + paper page (filled by script.js) -->
+        <div class="skill-modal" id="skillModal" aria-hidden="true">
+            <div class="skill-modal-backdrop" data-close></div>
+            <div class="skill-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="smTitle">
+                <header class="sm-cover">
+                    <img class="sm-scene" id="smScene" alt="">
+                    <div class="sm-icon" id="smIcon" aria-hidden="true"></div>
+                    <div class="sm-intro">
+                        <span class="sm-badge" id="smBadge"></span>
+                        <h3 class="sm-title" id="smTitle"></h3>
+                        <p class="sm-subtitle" id="smSubtitle"></p>
+                    </div>
+                    <div class="sm-nav">
+                        <button type="button" id="smPrev" aria-label="Previous skill">&#8592;</button>
+                        <button type="button" id="smNext"><span id="smNextName"></span><span aria-hidden="true">&#8594;</span></button>
+                    </div>
+                </header>
+                <div class="sm-page">
+                    <div class="sm-body" id="smBody">
+                        <section class="sm-block">
+                            <h4 class="sm-section-title">What I do</h4>
+                            <div class="sm-skills" id="smSkills"></div>
+                        </section>
+                        <section class="sm-block">
+                            <h4 class="sm-section-title">What I use</h4>
+                            <ul class="sm-tech" id="smTech"></ul>
+                        </section>
+                        <section class="sm-block" id="smProjectsBlock">
+                            <h4 class="sm-section-title">Key projects</h4>
+                            <div id="smProjects"></div>
+                        </section>
+                        <p class="sm-info" id="smInfo"></p>
+                    </div>
+                </div>
+                <button type="button" class="skill-modal-close" data-close aria-label="Close">&times;</button>
+            </div>
+        </div>
+
+    <script defer src="skills-data.js?v=5"></script>
+    <script defer src="projects-data.js?v=10"></script>
+    <script defer src="projects-ui.js?v=20"></script>
+    <script defer src="about-badge.js?v=5"></script>
+    <script defer src="assets/vendor/gsap.min.js"></script>
+    <script defer src="assets/vendor/ScrollTrigger.min.js"></script>
+    <script defer src="assets/vendor/SplitText.min.js"></script>
+    <script defer src="assets/vendor/CustomEase.min.js"></script>
+    <script defer src="assets/vendor/lenis.min.js"></script>
+    <script defer src="script.js?v=24"></script>
+    <script defer src="scroll-fx.js?v=15"></script>
+
+    <!-- Joe AI Portfolio Chatbot -->
+    <div class="joe-root" id="joeRoot">
+        <div class="joe-stage">
+            <div class="joe-window" id="joeWindow" role="dialog" aria-labelledby="joeTitle" aria-hidden="true" data-lenis-prevent>
+                <header class="joe-header">
+                    <span class="joe-face" data-joe-cat aria-hidden="true"></span>
+                    <div class="joe-heading">
+                        <h2 class="joe-title" id="joeTitle">Ask <em>Joe</em></h2>
+                        <p class="joe-status">Abishek's AI assistant</p>
+                    </div>
+                    <div class="joe-controls">
+                        <button type="button" class="joe-ctrl-btn" id="joeClear" title="Clear conversation" aria-label="Clear conversation">
+                            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/></svg>
+                        </button>
+                        <button type="button" class="joe-ctrl-btn" id="joeClose" title="Close" aria-label="Close chat">
+                            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+                        </button>
+                    </div>
+                </header>
+
+                <div class="joe-messages" id="joeMessages" aria-live="polite" data-lenis-prevent></div>
+
+                <div class="joe-suggestions" id="joeSuggestions">
+                    <button type="button" class="joe-chip" data-q="Tell me about Abishek">Tell me about Abishek <span aria-hidden="true">&#8594;</span></button>
+                    <button type="button" class="joe-chip" data-q="View his projects">View his projects <span aria-hidden="true">&#8594;</span></button>
+                    <button type="button" class="joe-chip" data-q="How can I get in touch with Abishek?">Get in touch <span aria-hidden="true">&#8594;</span></button>
+                </div>
+
+                <div class="joe-input-wrap">
+                    <div class="joe-input-bar">
+                        <input type="text" class="joe-input" id="joeInput" placeholder="Ask a question" maxlength="500" autocomplete="off" aria-label="Message Joe">
+                        <button type="button" class="joe-send" id="joeSend" aria-label="Send message">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Floating Launcher -->
+        <button type="button" class="joe-launcher" id="joeLauncher" aria-label="Chat with Joe, Abishek's cat and AI assistant" aria-expanded="false" aria-controls="joeWindow">
+            <!-- Joe the cat is drawn and moved by cat.js -->
+        </button>
+    </div>
+
+    <link rel="stylesheet" href="chatbot.css?v=13">
+    <script defer src="cat.js?v=5"></script>
+    <script defer src="chatbot.js?v=12"></script>
+</body>
+</html>

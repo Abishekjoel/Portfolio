@@ -1,0 +1,9 @@
+# Kept on this computer, not needed by the live site
+node_modules
+.env*
+dev-server.js
+assets/*.mp4
+assets/*.png
+assets/projects/*.png
+assets/vendor/three.min.js
+projects-gl.js

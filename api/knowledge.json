@@ -1,0 +1,190 @@
+{
+  "assistantName": "Joe",
+  "personal": {
+    "name": "Abishek Joel",
+    "role": "AI / ML Engineer & Full Stack Developer",
+    "headline": "Building digital experiences that feel alive.",
+    "bio": "B.E. Computer Science graduate currently pursuing an MBA, with a strong focus on Artificial Intelligence and Machine Learning. Currently working at FoxTech Private Solutions as an AI ML Engineer, building intelligent solutions and combining technology, interaction, and visual storytelling.",
+    "location": "Nagercoil, India",
+    "availability": "Available",
+    "contact": {
+      "email": "joeljoel3813@gmail.com",
+      "github": "https://github.com/Abishekjoel",
+      "linkedin": "https://www.linkedin.com/in/abishek-joel-g-m-b81549371/",
+      "instagram": "https://www.instagram.com/abishek_joey_02/",
+      "portfolioContactSection": "#Contact"
+    }
+  },
+  "education": [
+    {
+      "degree": "B.E. in Computer Science",
+      "status": "Graduate"
+    },
+    {
+      "degree": "MBA",
+      "status": "Currently Pursuing"
+    }
+  ],
+  "experience": [
+    {
+      "role": "AI ML Engineer",
+      "company": "FoxTech Private Solutions",
+      "status": "Current",
+      "description": "Building intelligent AI/ML solutions and continuously learning and applying modern machine learning and software engineering practices."
+    }
+  ],
+  "skills": [
+    {
+      "category": "Full Stack Development",
+      "summary": "End-to-end web development with modern frontend frameworks, high-performance backends, and scalable database layers.",
+      "technologies": [
+        "HTML", "CSS", "JavaScript", "TypeScript", "Bootstrap", "Tailwind CSS",
+        "React", "Next.js", "Node.js", "Express", "Django", "Django REST Framework",
+        "FastAPI", "SQL", "PostgreSQL", "Supabase"
+      ],
+      "proficiency": { "Frontend": "95%", "Backend": "92%", "Database": "90%" }
+    },
+    {
+      "category": "AI & Machine Learning",
+      "summary": "Designing neural networks, generative AI pipelines, RAG systems, computer vision models, and predictive pipelines.",
+      "technologies": [
+        "Python", "PyTorch", "TensorFlow", "Scikit-Learn", "OpenCV",
+        "Hugging Face", "LangChain", "ChromaDB", "NumPy", "Pandas",
+        "CUDA", "RAG", "ADK", "ML5", "MLXtend"
+      ],
+      "proficiency": { "ML Models": "94%", "Deep Learning": "90%", "Gen AI & RAG": "92%", "Computer Vision": "88%" }
+    },
+    {
+      "category": "Project Management",
+      "summary": "Agile sprint planning, roadmapping, git release governance, and cross-functional team collaboration.",
+      "technologies": [
+        "Jira", "Linear", "Git", "GitHub", "Trello", "Confluence",
+        "Notion", "Slack", "Agile / Scrum", "Figma", "FRD", "Sprint Planning"
+      ],
+      "proficiency": { "Sprint Delivery": "92%", "Version Control": "95%", "Team Leadership": "90%" }
+    },
+    {
+      "category": "UI/UX & Design",
+      "summary": "Crafting accessible user interfaces, design systems, micro-interactions, and 3D WebGL experiences.",
+      "technologies": [
+        "Figma", "Framer", "Tailwind CSS", "CSS3 / SCSS", "GSAP",
+        "Three.js", "Adobe XD", "Storybook", "SVG Animation", "Spline"
+      ],
+      "proficiency": { "UI Systems": "95%", "Prototyping": "91%", "UX Research": "88%" }
+    },
+    {
+      "category": "DevOps & Cloud",
+      "summary": "Building resilient cloud infrastructure, container orchestration, CI/CD pipelines, and high-availability databases.",
+      "technologies": [
+        "Docker", "Kubernetes", "AWS", "Google Cloud", "Terraform",
+        "GitHub Actions", "Linux / Bash", "Nginx", "PostgreSQL", "Redis", "Prometheus"
+      ],
+      "proficiency": { "Containers": "92%", "CI/CD Automation": "90%", "Cloud Uptime": "88%" }
+    }
+  ],
+  "projects": [
+    {
+      "title": "Kainook",
+      "category": "Full Stack / Travel & Booking",
+      "description": "International hotel, apartment, and car rental platform spanning web and mobile.",
+      "technologies": ["Web", "Mobile", "Full Stack"],
+      "liveUrl": "https://kainook.com/"
+    },
+    {
+      "title": "Gigznation",
+      "category": "Full Stack / Marketplace",
+      "description": "Artist and venue gig booking portal connecting performers with event spaces.",
+      "technologies": ["Full Stack", "Web Platform"],
+      "liveUrl": "https://www.gigznation.com/"
+    },
+    {
+      "title": "Sithara Marina",
+      "category": "Full Stack / Booking",
+      "description": "Luxury yacht booking platform with modern interactive web experience.",
+      "technologies": ["Frontend", "Full Stack", "Vercel"],
+      "liveUrl": "https://sithara-marina-fe-1wgk-chi.vercel.app/"
+    },
+    {
+      "title": "Little Sparks",
+      "category": "Web Development",
+      "description": "Daycare program website built for clarity, warmth, and parent engagement.",
+      "technologies": ["HTML", "CSS", "JavaScript"],
+      "liveUrl": "https://www.littlesparksglobal.com/daycare-program.html"
+    },
+    {
+      "title": "Violence Detection System",
+      "category": "AI / Computer Vision & Full Stack",
+      "description": "Real-time violence detection web application powered by a PyTorch R3D-18 3D CNN model.",
+      "technologies": ["React", "Django REST Framework", "PyTorch", "R3D-18", "Computer Vision"]
+    },
+    {
+      "title": "Alzheimer's Disease Prediction (NeuroVista)",
+      "category": "AI / Medical Imaging",
+      "description": "Deep learning medical imaging system combining CNN and Swin Transformer architectures for Alzheimer's prediction.",
+      "technologies": ["Python", "CNN", "Swin Transformer", "Deep Learning"],
+      "githubUrl": "https://github.com/Abishekjoel/Alzheimer-s-Disease-Prediction"
+    },
+    {
+      "title": "MelanoScan",
+      "category": "AI / Healthcare & Full Stack",
+      "description": "Melanoma skin lesion screening platform integrating YOLOv9 and Faster R-CNN with a React and Django stack.",
+      "technologies": ["React", "Django", "YOLOv9", "Faster R-CNN", "Computer Vision"],
+      "githubUrl": "https://github.com/Abishekjoel/MelanoScan"
+    },
+    {
+      "title": "BlinkWise",
+      "category": "AI / Healthcare",
+      "description": "Automated diabetic retinopathy detection system analyzing retinal scan images.",
+      "technologies": ["Python", "Deep Learning", "Computer Vision"],
+      "githubUrl": "https://github.com/Abishekjoel/BlinkWise"
+    },
+    {
+      "title": "CloudDNA",
+      "category": "AI / Document Intelligence",
+      "description": "AI document intelligence platform featuring OCR, NLP, and document similarity analysis.",
+      "technologies": ["OCR", "NLP", "Python", "Document Similarity"],
+      "githubUrl": "https://github.com/Abishekjoel/CLOUD-DNA"
+    },
+    {
+      "title": "ComicCraft",
+      "category": "Generative AI",
+      "description": "AI comic generator combining Google Gemini for storytelling and Stable Diffusion for panel artwork.",
+      "technologies": ["Gemini", "Stable Diffusion", "Generative AI"],
+      "githubUrl": "https://github.com/Abishekjoel/ComicCraft"
+    },
+    {
+      "title": "WanderIQ",
+      "category": "AI / Travel",
+      "description": "AI travel planner built with FastAPI, Groq LLM, and OpenStreetMap integration.",
+      "technologies": ["FastAPI", "Groq LLM", "OpenStreetMap", "Python"],
+      "githubUrl": "https://github.com/Abishekjoel/WanderIQ"
+    },
+    {
+      "title": "Roomora AI",
+      "category": "Generative AI / Design",
+      "description": "AI-powered interior design assistant using Groq and Pollinations AI.",
+      "technologies": ["Groq", "Pollinations AI", "Generative AI"],
+      "githubUrl": "https://github.com/Abishekjoel/Roomora-AI"
+    },
+    {
+      "title": "VeriDocX",
+      "category": "Blockchain",
+      "description": "Blockchain-based document authentication and verification system backed by IPFS.",
+      "technologies": ["Blockchain", "IPFS", "Smart Contracts"],
+      "githubUrl": "https://github.com/Abishekjoel/VeriDocX"
+    },
+    {
+      "title": "CareNova",
+      "category": "AI / Healthcare Chatbot",
+      "description": "AI-powered healthcare conversational assistant.",
+      "technologies": ["AI", "NLP", "Chatbot"],
+      "githubUrl": "https://github.com/Abishekjoel/CareNova"
+    }
+  ],
+  "notListed": [
+    "Formal certifications list",
+    "Exact employment start/end dates or past employers before FoxTech Private Solutions",
+    "Phone number (suggest email or the contact form instead)",
+    "X (Twitter) or YouTube: Abishek has no account there"
+  ]
+}
